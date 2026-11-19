@@ -20,3 +20,13 @@ __pycache__/
 Thumbs.db
 desktop.ini
 *.idsig
+
+# ---- 一次性传输工作区（2026-11-07 手机迅雷下载 → NAS 的单次搬运）----
+# nas-xfer/ 里是那一次搬运的会话现场，不入库：
+#   1) todo*.json / manifest.* / inv.txt / nas_*.txt / part*.tsv / rest*.tsv 是片单与分片计划，
+#      含私有影片名、体积与目标路径，属个人数据，不能进公开仓库；
+#   2) send.py / drive.py / drive2.py / push.py 是同一驱动器的 4 个迭代（只差 shell 引号与端口数），
+#      recon.py 依赖 manifest.json 才有意义，全部硬编码本机 adb 路径、NAS IP 与手机 ThunderDownload 目录；
+#   3) 唯一有复用价值的是 nas_recv.py（NAS 侧多端口 TCP 接收 + 断点续传 + 尺寸校验），
+#      但它同样写死 /vol1/1000/video，留在本地；将来要复用先抽成通用脚本再入库。
+nas-xfer/
