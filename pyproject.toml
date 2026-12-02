@@ -1,0 +1,15 @@
+[project]
+name = "redmik20"
+version = "0.0.0"
+description = "local env pin (managed by uv)"
+requires-python = ">=3.12,<3.13"
+dependencies = [
+    "pillow>=10.0",
+    "numpy>=1.26",
+]
+
+[tool.uv]
+package = false
+
+[dependency-groups]
+dev = []
