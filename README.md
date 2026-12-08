@@ -111,3 +111,18 @@
 ## License
 
 [MIT](LICENSE)
+
+<!-- recent:begin -->
+## 最近更新
+
+> 本块由 `home\tools\repo-front\repo_front.py` 生成：每次合并/推送前重跑一次，**别手改**（手改会被下次生成覆盖）。
+
+| 日期 | 提交 | 变化 |
+|---|---|---|
+| 2026-12-02 | `7af8c19` | chore: adb_keepalive.ps1 + 会话日志入库；补 pyproject/uv.lock/.python-version 环境钉 |
+| 2026-11-19 | `8cf7f9a` | chore: 忽略 nas-xfer/（一次性手机→NAS 搬运工作区） |
+| 2026-11-02 | `f96f996` | feat: 相机变焦（滚轮 / 双指捏合），替代原滚轮改尺寸 |
+| 2026-11-01 | `68f9cc1` | feat: 开机自启改走 wait_phone（先等手机上线再起浮窗） |
+| 2026-11-01 | `56bddf6` | fix: 重启稳定性（手机重启 30s 自愈 / PC 开机自启） |
+| 2026-11-01 | `ae73ecf` | feat: 无 USB 也能跑（动态 serial + adb forward 回退） |
+<!-- recent:end -->
